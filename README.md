@@ -1,5 +1,5 @@
 <h1 align="center">Hi 👋, I'm Shadmehr</h1>
-<h3 align="center">Game Design Student • Unity Developer • FiveM Systems Builder</h3>
+<h3 align="center">Game Development Student • Unity Developer • FiveM Systems Builder</h3>
 
 <p align="center">
   <img src="https://readme-typing-svg.demolab.com?font=Fira+Code&size=20&pause=1000&color=36BCF7&center=true&vCenter=true&width=500&lines=Building+games+in+Unity+%2F+C%23;Crafting+FiveM+ESX+systems;Turning+ideas+into+playable+worlds" alt="Typing SVG" />
@@ -9,7 +9,7 @@
 
 ### 🚀 About Me
 
-- 🎮 Game Design student at **SAE University College**, Dubai
+- 🎮 Game Development student at **SAE University College**, Dubai
 - 🛠️ Currently building a **Tower Defense mobile game** in Unity with my team
 - 🖥️ Developing a full **FiveM ESX Legacy roleplay server** with custom resources (restaurant systems, boss menus, criminal OS tablets, weather engine, phone app)
 - 📚 Deep-diving into C# fundamentals — OOP, ScriptableObjects, Singleton architecture, Object Pooling
