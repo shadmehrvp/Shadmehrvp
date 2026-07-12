@@ -11,9 +11,7 @@
 
 - 🎮 Game Development student at **SAE University College**, Dubai
 - 🛠️ Currently building a **Tower Defense mobile game** in Unity with my team
-- 🖥️ Developing a full **FiveM ESX Legacy roleplay server** with custom resources (restaurant systems, boss menus, criminal OS tablets, weather engine, phone app)
-- 📚 Deep-diving into C# fundamentals — OOP, ScriptableObjects, Singleton architecture, Object Pooling
-- ⚡ High-end setup: Ryzen 7800X3D / RTX 5070 / 32GB DDR5
+- 📚 Deep-diving into C# fundamentals 
 - 🌱 Learning by building — writing systems from scratch to master the fundamentals
 
 ---
@@ -52,8 +50,8 @@
  ScriptableObject-driven crafting system with recipes and dynamic UI.
 </td>
 <td width="50%">
- <b>🌆 FiveM ESX Server Suite</b><br/>
- Custom restaurant/kitchen system, boss tablet menu, criminal OS (BlackNET), Markov-chain weather engine, full smartphone resource.
+ <b>🌆 FiveM ESX/QB scripts </b><br/>
+ Custom restaurant/kitchen system, boss tablet menu, criminal OS (BlackNET).
 </td>
 </tr>
 </table>
