@@ -1,6 +1,6 @@
 <!-- ===================== HEADER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:0f0c29,50:302b63,100:36BCF7&height=220&section=header&text=Shadmehr&fontSize=72&fontColor=ffffff&animation=fadeIn&fontAlignY=36&desc=Game%20Developer%20%E2%80%A2%20Unity%20%26%20Network%20Programmer%20%E2%80%A2%20FiveM%20Systems%20Builder&descSize=16&descAlignY=58" width="100%"/>
+  <img src="./banner.svg" width="100%"/>
 </p>
 
 <p align="center">
@@ -133,5 +133,5 @@ Restaurant creator, hunting, farming, power grid, gunsmith workbench, job centre
 
 <!-- ===================== FOOTER ===================== -->
 <p align="center">
-  <img src="https://capsule-render.vercel.app/api?type=waving&color=0:36BCF7,50:302b63,100:0f0c29&height=120&section=footer" width="100%"/>
+  <img src="./footer.svg" width="100%"/>
 </p>
